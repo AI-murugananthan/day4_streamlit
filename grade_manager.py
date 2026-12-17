@@ -9,7 +9,7 @@ st.subheader("Student Grade Manager")
 if "students" not in st.session_state:
     st.session_state.students = []
 
-# Grade calculation function
+# Grade calculation function and mapping
 def calculate_grade(mark):
 
     if mark >= 90:
